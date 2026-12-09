@@ -1,0 +1,7 @@
+"menu.focus" = "Focar ao passar o rato";
+"menu.accessibility" = "Acessibilidade…";
+"menu.about" = "Sobre a FFWM";
+"menu.quit" = "Sair da FFWM";
+"status.permission" = "A FFWM precisa de permissão de Acessibilidade";
+"status.active" = "FFWM · Foco ao passar o rato";
+"status.paused" = "FFWM · Em pausa";

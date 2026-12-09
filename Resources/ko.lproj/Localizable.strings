@@ -1,0 +1,7 @@
+"menu.focus" = "포인터 아래의 윈도우 활성화";
+"menu.accessibility" = "손쉬운 사용…";
+"menu.about" = "FFWM에 관하여";
+"menu.quit" = "FFWM 종료";
+"status.permission" = "FFWM에 손쉬운 사용 권한이 필요합니다";
+"status.active" = "FFWM · 포인터 아래의 윈도우 활성화";
+"status.paused" = "FFWM · 일시 정지됨";

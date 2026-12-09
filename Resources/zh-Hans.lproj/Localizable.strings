@@ -1,0 +1,7 @@
+"menu.focus" = "自动聚焦指针下的窗口";
+"menu.accessibility" = "辅助功能…";
+"menu.about" = "关于 FFWM";
+"menu.quit" = "退出 FFWM";
+"status.permission" = "FFWM 需要辅助功能权限";
+"status.active" = "FFWM · 自动聚焦指针下的窗口";
+"status.paused" = "FFWM · 已暂停";

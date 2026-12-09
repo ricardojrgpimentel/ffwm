@@ -1,0 +1,7 @@
+"menu.focus" = "Fenster unter dem Mauszeiger aktivieren";
+"menu.accessibility" = "Bedienungshilfen…";
+"menu.about" = "Über FFWM";
+"menu.quit" = "FFWM beenden";
+"status.permission" = "FFWM benötigt Zugriff auf die Bedienungshilfen";
+"status.active" = "FFWM · Fenster unter dem Mauszeiger aktivieren";
+"status.paused" = "FFWM · Pausiert";

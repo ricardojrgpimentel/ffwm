@@ -4,8 +4,8 @@ import ApplicationServices
 final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     private let monitor = FocusMonitor()
     private let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
-    private let focusItem = NSMenuItem(title: "Focar ao passar o rato", action: #selector(toggleFocus), keyEquivalent: "")
-    private let accessibilityItem = NSMenuItem(title: "Acessibilidade…", action: #selector(openAccessibilitySettings), keyEquivalent: "")
+    private let focusItem = NSMenuItem(title: NSLocalizedString("menu.focus", comment: "Toggle focus on hover"), action: #selector(toggleFocus), keyEquivalent: "")
+    private let accessibilityItem = NSMenuItem(title: NSLocalizedString("menu.accessibility", comment: "Open Accessibility settings"), action: #selector(openAccessibilitySettings), keyEquivalent: "")
     private var focusEnabled = !UserDefaults.standard.bool(forKey: "paused")
     private var trusted = false
     private var menuOpen = false
@@ -18,8 +18,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         accessibilityItem.target = self
         menu.addItem(accessibilityItem)
         menu.addItem(.separator())
-        menu.addItem(withTitle: "About FFWM", action: #selector(showAbout), keyEquivalent: "").target = self
-        menu.addItem(withTitle: "Sair da FFWM", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q").target = NSApp
+        menu.addItem(withTitle: NSLocalizedString("menu.about", comment: "Show the About panel"), action: #selector(showAbout), keyEquivalent: "").target = self
+        menu.addItem(withTitle: NSLocalizedString("menu.quit", comment: "Quit the app"), action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q").target = NSApp
         item.button?.title = "FFWM"
         item.menu = menu
         refresh()
@@ -72,8 +72,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         focusItem.state = focusEnabled ? .on : .off
         accessibilityItem.state = trusted ? .on : .off
         item.button?.appearsDisabled = !focusEnabled || !trusted
-        item.button?.toolTip = !trusted ? "FFWM precisa de acesso em Acessibilidade" :
-            (focusEnabled ? "FFWM · Foco ao passar o rato" : "FFWM · Em pausa")
+        item.button?.toolTip = !trusted ? NSLocalizedString("status.permission", comment: "Status when Accessibility permission is missing") :
+            (focusEnabled ? NSLocalizedString("status.active", comment: "Status while hover focus is enabled") : NSLocalizedString("status.paused", comment: "Status while hover focus is paused"))
         if focusEnabled && trusted && !menuOpen { monitor.start() } else { monitor.stop() }
     }
 }

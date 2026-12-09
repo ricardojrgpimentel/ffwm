@@ -1,0 +1,7 @@
+"menu.focus" = "自動聚焦游標下的視窗";
+"menu.accessibility" = "輔助使用…";
+"menu.about" = "關於 FFWM";
+"menu.quit" = "結束 FFWM";
+"status.permission" = "FFWM 需要輔助使用權限";
+"status.active" = "FFWM · 自動聚焦游標下的視窗";
+"status.paused" = "FFWM · 已暫停";

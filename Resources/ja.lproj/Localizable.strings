@@ -1,0 +1,7 @@
+"menu.focus" = "ポインタの下のウインドウをアクティブにする";
+"menu.accessibility" = "アクセシビリティ…";
+"menu.about" = "FFWM について";
+"menu.quit" = "FFWM を終了";
+"status.permission" = "FFWM にはアクセシビリティの許可が必要です";
+"status.active" = "FFWM · ポインタの下のウインドウをアクティブにします";
+"status.paused" = "FFWM · 一時停止中";

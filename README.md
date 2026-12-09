@@ -2,26 +2,28 @@
 
 *Focus the Fucking Window, Mac.*
 
-A FFWM fica na barra de menus. Passa o rato para a parte visível de outra janela e deixa-o lá por um instante. A FFWM traz essa janela para a frente e dá-lhe o foco do teclado. Podes passar por cima de botões e ligações sem os acionar.
+Move the pointer over a window and start typing. FFWM lives in the macOS menu bar and brings the window under the pointer to the front after about 160 ms. It works between apps and between windows of the same app.
 
-## Download
+**[Download FFWM 0.2.0 for Apple Silicon](https://github.com/ricardojrgpimentel/ffwm/releases/download/v0.2.0/FFWM-0.2.0-macOS-arm64.zip)** · macOS 13 or later
 
-[Descarregar FFWM 0.1.0 para Apple Silicon](https://github.com/ricardojrgpimentel/ffwm/releases/download/v0.1.0/FFWM-0.1.0-macOS-arm64.zip) · macOS 13 ou posterior.
+## Getting started
 
-Extrai o ZIP e move **FFWM.app** para **Aplicações** antes de a abrir. Esta primeira versão tem uma assinatura local (ad hoc) e não foi notarizada pela Apple. Se o macOS bloquear a primeira abertura, consulta o [guia da Apple para abrir uma app de um programador não identificado](https://support.apple.com/guide/mac-help/mh40616/mac).
+1. Unzip the download, move **FFWM.app** to **Applications**, and open it. This release uses an ad hoc signature and has not been notarized by Apple. [Apple’s guide to opening an app from an unidentified developer](https://support.apple.com/guide/mac-help/mh40616/mac)
+2. Choose **FFWM → Accessibility…** in the menu bar and enable FFWM in System Settings. If the app is missing, click **+** and select it from Applications. A checkmark in the FFWM menu confirms access.
+3. Leave two windows visible and move the pointer over the other window. FFWM keeps focus in place while you drag. With the pointer still, you can switch apps using ⌘Tab and keep typing.
 
-## Usar
+Use **Focus on Hover** to pause or resume. **About FFWM** shows the installed version and the developer’s website. [ricardopimen.tel](https://ricardopimen.tel)
 
-1. Abre **FFWM** na pasta **Aplicações**.
-2. No menu **FFWM**, clica em **Acessibilidade…** para abrir **Privacidade e Segurança → Acessibilidade** e ativa a **FFWM**. Se não aparecer na lista, usa o botão **+** para selecionar a app. O visto junto à opção do menu indica que a permissão está ativa.
-3. Deixa duas janelas visíveis e passa o rato de uma para a outra. Também podes experimentar com duas janelas da mesma aplicação.
+If the Accessibility checkmark disappears after an update, remove the old FFWM entry in **System Settings → Privacy & Security → Accessibility**, then add and enable the updated app.
 
-No menu **FFWM**, usa **Focar ao passar o rato** para pausar ou retomar o foco automático e **Sair da FFWM** para fechar a app. **About FFWM** mostra a versão e um link para [ricardopimen.tel](https://ricardopimen.tel).
+## Languages
 
-O foco muda depois de cerca de 160 ms sobre a mesma janela. Fica suspenso enquanto arrastas com o rato. Com o ponteiro parado, podes mudar de app com ⌘Tab e continuar a escrever.
+FFWM follows your Mac’s preferred languages and uses English as its fallback. It also supports Portuguese, Spanish, French, German, Chinese (Simplified and Traditional), Japanese, and Korean.
 
-## Compilar
+To use a different language just for FFWM, open **System Settings → General → Language & Region → Applications**, add FFWM, choose a language, and relaunch the app.
 
-Num Mac com as Command Line Tools da Apple, executa `make` na pasta do projeto. O resultado é uma app para a arquitetura do Mac que a compilou. Executa `make test` para verificar o atraso, a passagem entre janelas e o cancelamento de um foco pendente.
+## Build from source
 
-A app identifica a janela através da API de Acessibilidade do macOS. O comportamento depende de a aplicação sob o ponteiro expor a janela através dessa API. [Documentação da Apple](https://developer.apple.com/documentation/applicationservices/1462077-axuielementcopyelementatposition)
+With Apple’s Command Line Tools installed, run `make` to build `build/FFWM.app` for your Mac’s architecture. Run `make test` to check the hover delay, window changes, and cancellation of pending focus.
+
+FFWM uses the macOS Accessibility API to locate windows. Apps must expose their windows through that API for FFWM to focus them. [Apple developer documentation](https://developer.apple.com/documentation/applicationservices/1462077-axuielementcopyelementatposition)

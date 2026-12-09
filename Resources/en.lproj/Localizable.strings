@@ -1,0 +1,7 @@
+"menu.focus" = "Focus on Hover";
+"menu.accessibility" = "Accessibility…";
+"menu.about" = "About FFWM";
+"menu.quit" = "Quit FFWM";
+"status.permission" = "FFWM needs Accessibility permission";
+"status.active" = "FFWM · Focus on hover";
+"status.paused" = "FFWM · Paused";

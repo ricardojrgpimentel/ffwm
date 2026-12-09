@@ -1,0 +1,7 @@
+"menu.focus" = "Activer la fenêtre au survol";
+"menu.accessibility" = "Accessibilité…";
+"menu.about" = "À propos de FFWM";
+"menu.quit" = "Quitter FFWM";
+"status.permission" = "FFWM a besoin de l’autorisation d’accessibilité";
+"status.active" = "FFWM · Activation au survol";
+"status.paused" = "FFWM · En pause";
