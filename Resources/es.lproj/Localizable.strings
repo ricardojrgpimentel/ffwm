@@ -5,3 +5,4 @@
 "status.permission" = "FFWM necesita permiso de accesibilidad";
 "status.active" = "FFWM · Enfoque al pasar el puntero";
 "status.paused" = "FFWM · En pausa";
+"menu.focusDelay" = "Retardo de enfoque";

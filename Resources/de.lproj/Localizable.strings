@@ -5,3 +5,4 @@
 "status.permission" = "FFWM benötigt Zugriff auf die Bedienungshilfen";
 "status.active" = "FFWM · Fenster unter dem Mauszeiger aktivieren";
 "status.paused" = "FFWM · Pausiert";
+"menu.focusDelay" = "Fokusverzögerung";

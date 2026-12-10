@@ -5,3 +5,4 @@
 "status.permission" = "FFWM 需要輔助使用權限";
 "status.active" = "FFWM · 自動聚焦游標下的視窗";
 "status.paused" = "FFWM · 已暫停";
+"menu.focusDelay" = "聚焦延遲";

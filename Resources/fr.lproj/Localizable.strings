@@ -5,3 +5,4 @@
 "status.permission" = "FFWM a besoin de l’autorisation d’accessibilité";
 "status.active" = "FFWM · Activation au survol";
 "status.paused" = "FFWM · En pause";
+"menu.focusDelay" = "Délai avant activation";

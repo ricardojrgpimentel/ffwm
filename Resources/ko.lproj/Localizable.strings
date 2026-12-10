@@ -5,3 +5,4 @@
 "status.permission" = "FFWM에 손쉬운 사용 권한이 필요합니다";
 "status.active" = "FFWM · 포인터 아래의 윈도우 활성화";
 "status.paused" = "FFWM · 일시 정지됨";
+"menu.focusDelay" = "포커스 지연 시간";

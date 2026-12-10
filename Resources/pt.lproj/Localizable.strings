@@ -5,3 +5,4 @@
 "status.permission" = "A FFWM precisa de permissão de Acessibilidade";
 "status.active" = "FFWM · Foco ao passar o rato";
 "status.paused" = "FFWM · Em pausa";
+"menu.focusDelay" = "Tempo até focar";

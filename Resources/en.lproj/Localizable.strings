@@ -5,3 +5,4 @@
 "status.permission" = "FFWM needs Accessibility permission";
 "status.active" = "FFWM · Focus on hover";
 "status.paused" = "FFWM · Paused";
+"menu.focusDelay" = "Focus Delay";

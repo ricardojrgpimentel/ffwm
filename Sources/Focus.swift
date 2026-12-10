@@ -36,7 +36,7 @@ struct WindowTarget: Equatable {
 
 final class FocusMonitor {
     private let system = AXUIElementCreateSystemWide()
-    private var hover = Hover<WindowTarget>(delay: 0.16)
+    private var hover = Hover<WindowTarget>(delay: FocusDelay.standard.seconds)
     private var lastPoint: CGPoint?
     private var timer: Timer?
 
@@ -44,7 +44,8 @@ final class FocusMonitor {
         AXUIElementSetMessagingTimeout(system, 0.15)
     }
 
-    func start() {
+    func start(delay: FocusDelay) {
+        hover.delay = delay.seconds
         guard timer == nil else { return }
         lastPoint = NSEvent.mouseLocation
         let tick = Timer.scheduledTimer(withTimeInterval: 0.05, repeats: true) { [weak self] _ in

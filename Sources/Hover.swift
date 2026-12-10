@@ -1,7 +1,17 @@
+enum FocusDelay: Int, CaseIterable {
+    case fast = 50
+    case standard = 160
+    case medium = 300
+    case slow = 500
+    case verySlow = 1000
+
+    var seconds: Double { Double(rawValue) / 1000 }
+}
+
 // A target must stay under the pointer for the dwell interval. Once handled,
 // leave it alone until the pointer moves, so keyboard switching still works.
 struct Hover<Target: Equatable> {
-    let delay: Double
+    var delay: Double
     private(set) var target: Target?
     private(set) var isPending = false
     private var enteredAt: Double = 0
